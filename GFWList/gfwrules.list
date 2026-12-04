@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-04 00:10:04
+!Last Modified: 2026-12-05 00:10:03
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -376,6 +376,7 @@ tumblrviewer
 ||r-pool.net
 ||w-pool.com
 !----------------------IDN----------------------
+||xn--tiq30f9x7a5ym3tz.com
 ||xn--kcrv3utim32hx9f6qe.com
 ||xn--1jqvh729avzfcy2d8ummib.com
 ||xn--9iqy04a7fi01l.com
@@ -3472,6 +3473,7 @@ iipdigital.usembassy.gov
 ||pximg.net
 ||python.com.tw
 !--------------------QQ-------------------------
+||qgcmz.com
 ||qingse.one
 ||qobuz.com
 ||quakemachinex.com
@@ -4296,6 +4298,7 @@ iipdigital.usembassy.gov
 ||vrporn.com
 ||vtunnel.com
 !--------------------WW-------------------------
+||waifulabs.com
 ||womany.net
 ||wallhaven.cc
 ||wtfpass.com
@@ -5416,6 +5419,7 @@ iipdigital.usembassy.gov
 ||cnineu.com
 ||cnproxy.com
 ||cnt.com.tw
+||coderxi.com
 ||coinegg.com
 ||coinw.com
 ||comic-mega.me
