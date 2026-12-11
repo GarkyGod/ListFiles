@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-11 00:10:04
+!Last Modified: 2026-12-12 00:10:04
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -1535,6 +1535,7 @@ iipdigital.usembassy.gov
 ||azirevpn.com
 ||boxun*.azurewebsites.net
 !--------------------BB-------------------------
+||buygpt.pro
 ||boylove.cc
 ||blue-plus.net
 ||briarproject.org
@@ -1705,6 +1706,7 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||cohere.com
 ||cnyes.com
 ||cmoney.tw
 ||cmmedia.com.tw
