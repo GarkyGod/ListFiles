@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-16 00:10:04
+!Last Modified: 2026-12-17 00:10:04
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -5023,7 +5023,6 @@ iipdigital.usembassy.gov
 ||gcc.ntu.edu.tw
 ||char.iis.sinica.edu.tw
 ||chardb.iis.sinica.edu.tw
-||xiaoxue.iis.sinica.edu.tw
 ||class.tn.edu.tw
 ||tyc.edu.tw
 ||000aa.com
@@ -5175,6 +5174,7 @@ iipdigital.usembassy.gov
 ||appshopper.com
 ||appspot-preview.com
 ||appteka.store
+||arhivach.ng
 ||army.mil
 ||art4tibet1998.org
 ||articles.sk
@@ -5668,7 +5668,6 @@ iipdigital.usembassy.gov
 ||cn.fmnnow.com
 ||focusvpn.com
 ||forum4hk.com
-||fotile.me
 ||video.foxbusiness.com
 ||foxgay.com
 ||fpmt.org
@@ -6188,7 +6187,6 @@ iipdigital.usembassy.gov
 ||miami-airport.com
 ||middle-way.net
 ||midphoto.com
-||mihk.hk
 ||mihr.com
 ||i.mij.rip
 ||mikocon.com
@@ -6214,6 +6212,7 @@ iipdigital.usembassy.gov
 ||mmmca.com
 ||mnews.tw
 ||mnewstv.com
+||mobilism.org
 ||moby.to
 ||mobypicture.com
 ||mofos.com
@@ -6324,7 +6323,6 @@ iipdigital.usembassy.gov
 ||notion.site
 ||notion.so
 ||novelasia.com
-||npnt.me
 ||ntdsf.tv
 ||ntdtv.ca
 ||ntdtv.co.kr
@@ -6761,7 +6759,6 @@ iipdigital.usembassy.gov
 ||tbtemple.org.uk
 ||tbthouston.org
 ||tccwonline.org
-||tcewf.org
 ||tchrd.org
 ||tcmm.com.tw
 ||tcnynj.org
@@ -6788,6 +6785,7 @@ iipdigital.usembassy.gov
 ||thegly.com
 ||thehousenews.com
 ||thelallantop.com
+||themoviedb.org
 ||thepiratebay.ee
 ||thetibetcenter.org
 ||thetibetmuseum.org
@@ -6908,7 +6906,6 @@ iipdigital.usembassy.gov
 ||twittbot.net
 ||twitterfeed.com
 ||twitvid.com
-||twiyia.com
 ||twnorth.org.tw
 ||twskype.com
 ||twt.tl
@@ -6916,6 +6913,7 @@ iipdigital.usembassy.gov
 ||twtrland.com
 ||txxx.com
 ||typekit.net
+||typesafe.ai
 ||ub0.cc
 ||ubddns.org
 ||srcf.ucam.org
@@ -6951,7 +6949,6 @@ iipdigital.usembassy.gov
 ||usmc.mil
 ||usocctn.com
 ||usus.cc
-||uyghur.co.uk
 ||uyghur-archive.com
 ||uyghurensemble.co.uk
 ||uyghurpress.com
@@ -6984,6 +6981,7 @@ iipdigital.usembassy.gov
 ||vivatube.com
 ||vjmedia.com.hk
 ||vllcs.org
+||vo.live
 ||voa.mobi
 ||voagd.com
 ||vocativ.com
