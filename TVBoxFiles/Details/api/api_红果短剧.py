@@ -5035,7 +5035,8 @@ def _search_loader(key: str) -> dict:
         return {"searchList": rows, "totalCount": len(rows)}
     last = {}
     try:
-        data = _data(SITE + "/search/" + quote(str(key), safe=""), timeout=10, attempts=1)
+#        data = _data(SITE + "/search/" + quote(str(key), safe=""), timeout=10, attempts=1)
+        data = _data(SITE + "/search/" + str(key), timeout=10, attempts=1)
         page = (data.get("loaderData") or {}).get("search_(keyword)/page") or {}
         if page.get("searchList"):
             return page
