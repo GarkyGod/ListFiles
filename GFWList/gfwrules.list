@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-17 00:10:04
+!Last Modified: 2026-12-18 00:10:04
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -2920,6 +2920,7 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||mobilism.org
 ||my-formosa.com.tw
 ||moneynet.com.tw
 ||master-insight.com
@@ -6212,7 +6213,6 @@ iipdigital.usembassy.gov
 ||mmmca.com
 ||mnews.tw
 ||mnewstv.com
-||mobilism.org
 ||moby.to
 ||mobypicture.com
 ||mofos.com
