@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-18 00:10:04
+!Last Modified: 2026-12-19 00:10:03
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -2081,6 +2081,7 @@ iipdigital.usembassy.gov
 ||dynawebinc.com
 ||dysfz.cc
 !--------------------EE-------------------------
+||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
 ||edigest.hk
@@ -2598,6 +2599,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||itsacg.com
 ||ipac.global
 ||infosec.exchange
 ||investing.com
@@ -3096,6 +3098,7 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||nhentai.com
 ||nextapple.com
 ||njavtv.com
 ||njav.tv
@@ -3885,7 +3888,6 @@ iipdigital.usembassy.gov
 ||token.im
 ||tokenlon.im
 ||tokenplus.app
-@@||*.tokenplus.app
 ||tardigrade.io
 ||torrentgalaxy.to
 ||tomp3.cc
