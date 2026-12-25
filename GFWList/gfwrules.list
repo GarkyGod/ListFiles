@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-25 00:10:04
+!Last Modified: 2026-12-26 00:10:10
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -4303,6 +4303,7 @@ iipdigital.usembassy.gov
 ||vrporn.com
 ||vtunnel.com
 !--------------------WW-------------------------
+||welib.gl
 ||waifulabs.com
 ||womany.net
 ||wallhaven.cc
