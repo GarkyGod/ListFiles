@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-26 00:10:10
+!Last Modified: 2026-12-27 00:10:07
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -1358,6 +1358,8 @@ iipdigital.usembassy.gov
 ||9bis.net
 ||9news.com.au
 !--------------------AA-------------------------
+||anntw.com
+||asiatimes.com
 ||aicu.cc
 ||livingatlas.arcgis.com
 ||basemaps.arcgis.com
@@ -1706,6 +1708,8 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||cdns.com.tw
+||cnews.com.tw
 ||cohere.com
 ||cnyes.com
 ||cmoney.tw
@@ -2320,6 +2324,7 @@ iipdigital.usembassy.gov
 ||fxcm-chinese.com
 ||f95zone.to
 !--------------------GG-------------------------
+||globalnewstv.com.tw
 ||greenbean.media
 ||gamma.app
 ||c.go-mpulse.net
@@ -2599,6 +2604,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||i-meihua.com
 ||itsacg.com
 ||ipac.global
 ||infosec.exchange
@@ -3287,6 +3293,7 @@ iipdigital.usembassy.gov
 ||ow.ly
 ||ozvoice.org
 !--------------------PP-------------------------
+||pinview.com.tw
 ||pulsehknews.com
 ||passiontimes.hk
 ||po-kaki-to.com
@@ -3846,6 +3853,8 @@ iipdigital.usembassy.gov
 ||syncback.com
 ||sotwe.com
 !--------------------TT-------------------------
+||taiwantimes.com.tw
+||taronews.tw
 ||thewitnesshk.com
 ||thestar.com
 ||thestandard.com.hk
@@ -5188,7 +5197,6 @@ iipdigital.usembassy.gov
 ||asg.to
 ||asia-gaming.com
 ||asiatgp.com
-||asiatimes.com
 ||asrockind.com
 ||assembly.go.kr
 ||atchinese.com
@@ -5346,7 +5354,6 @@ iipdigital.usembassy.gov
 ||ccvoice.ca
 ||ccw.org.tw
 ||cdnews.com.tw
-||cdns.com.tw
 ||cdp1989.org
 ||centurys.net
 ||cex.io
@@ -5422,7 +5429,6 @@ iipdigital.usembassy.gov
 ||cnbc.com
 ||download.cnet.com
 ||cnex.org.cn
-||cnineu.com
 ||cnproxy.com
 ||cnt.com.tw
 ||coderxi.com
@@ -5711,7 +5717,6 @@ iipdigital.usembassy.gov
 ||fromchinatousa.net
 ||fsurf.com
 ||fucd.com
-||fuckgfw.org
 ||fulione.com
 ||fulue.com
 ||funp.com
@@ -5770,7 +5775,6 @@ iipdigital.usembassy.gov
 ||globalexchange.org
 ||globalmediaoutreach.com
 ||globalmuseumoncommunism.org
-||globalnewstv.com.tw
 ||globalr2p.org
 ||globaltm.org
 ||glock.com
@@ -6042,6 +6046,7 @@ iipdigital.usembassy.gov
 ||kagyu.org
 ||kagyumonlam.org
 ||kagyunews.com.hk
+||kaigpt.ai
 ||kakaocdn.net
 ||kakaocorp.com
 ||kanzhongguo.com
