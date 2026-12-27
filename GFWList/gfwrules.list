@@ -1,5 +1,5 @@
 !
-!Last Modified: 2026-12-27 00:10:07
+!Last Modified: 2026-12-28 00:10:04
 !
 !------------------------- illustrate -------------------------
 !-- Adblock Plus (ABP) 過濾規則語法 --
@@ -1537,6 +1537,8 @@ iipdigital.usembassy.gov
 ||azirevpn.com
 ||boxun*.azurewebsites.net
 !--------------------BB-------------------------
+||businessinsider.jp
+||bunshun.jp
 ||buygpt.pro
 ||boylove.cc
 ||blue-plus.net
@@ -1708,6 +1710,9 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||chugoku-np.co.jp
+||chibanippo.co.jp
+||chiangraitimes.com
 ||cdns.com.tw
 ||cnews.com.tw
 ||cohere.com
@@ -1959,6 +1964,7 @@ iipdigital.usembassy.gov
 ||mike.cz.cc
 ||nic.cz.cc
 !--------------------DD-------------------------
+||diamond.jp
 ||danmakus.com
 ||duck.ai
 ||dh.net
@@ -2324,6 +2330,7 @@ iipdigital.usembassy.gov
 ||fxcm-chinese.com
 ||f95zone.to
 !--------------------GG-------------------------
+||gunosy.com
 ||globalnewstv.com.tw
 ||greenbean.media
 ||gamma.app
@@ -2465,6 +2472,7 @@ iipdigital.usembassy.gov
 ||gunsamerica.com
 |http://gvlib.com
 !--------------------HH-------------------------
+||hokkaido-np.co.jp
 ||hkfeature.com
 ||hkcourtnews.com
 ||hkcitycreation.com
@@ -2604,6 +2612,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||jbpress.ismedia.jp
 ||i-meihua.com
 ||itsacg.com
 ||ipac.global
@@ -2730,6 +2739,7 @@ iipdigital.usembassy.gov
 ||iyouport.com
 ||iyouport.org
 !--------------------JJ-------------------------
+||j-cast.com
 ||ga.jspm.io
 ||javchu.com
 ||jkforum.net
@@ -2781,6 +2791,9 @@ iipdigital.usembassy.gov
 ||juziyue.com
 ||cdn.jwplayer.com
 !--------------------KK-------------------------
+||kyoto-np.co.jp
+||kobe-np.co.jp
+||kanaloco.jp
 ||kimootoko.net
 ||kards.com
 ||kfor.com
@@ -2836,6 +2849,7 @@ iipdigital.usembassy.gov
 ||kzaobao.com
 ||kzeng.info
 !--------------------LL-------------------------
+||news.livedoor.com
 ||limedia.tw
 ||lifesitenews.com
 ||linux.sb
@@ -2928,6 +2942,7 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||mainichi.jp
 ||mobilism.org
 ||my-formosa.com.tw
 ||moneynet.com.tw
@@ -3104,6 +3119,12 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||newsdig.tbs.co.jp
+||news.ntv.co.jp
+||nishinippon.co.jp
+||nifty.com
+||www3.nhk.or.jp
+||newspicks.com
 ||nhentai.com
 ||nextapple.com
 ||njavtv.com
@@ -3221,6 +3242,7 @@ iipdigital.usembassy.gov
 ||nybooks.com
 ||nypost.com
 !--------------------OO-------------------------
+||okinawatimes.co.jp
 ||oldmapsonline.org
 ||umap.openstreetmap.fr
 ||overdrive.com
@@ -3293,6 +3315,7 @@ iipdigital.usembassy.gov
 ||ow.ly
 ||ozvoice.org
 !--------------------PP-------------------------
+||president.jp
 ||pinview.com.tw
 ||pulsehknews.com
 ||passiontimes.hk
@@ -3606,6 +3629,8 @@ iipdigital.usembassy.gov
 ||raphael.app
 ||rule34.us
 !--------------------SS-------------------------
+||smartnews.com
+||slownews.com
 ||spacedesk.net
 ||singpao.com.hk
 ||shanghainationalparty.com
@@ -3853,6 +3878,11 @@ iipdigital.usembassy.gov
 ||syncback.com
 ||sotwe.com
 !--------------------TT-------------------------
+||txbiz.tv-tokyo.co.jp
+||tokyo-np.co.jp
+||thaipbsworld.com
+||thaiexaminer.com
+||thaipublica.org
 ||taiwantimes.com.tw
 ||taronews.tw
 ||thewitnesshk.com
@@ -4506,6 +4536,7 @@ iipdigital.usembassy.gov
 ||xxxx.com.au
 |http://xxxymovies.com
 !--------------------YY-------------------------
+||yomiuri.co.jp
 ||mc.yandex.ru
 ||youversionapi.com
 ||yfsp.tv
@@ -6070,7 +6101,6 @@ iipdigital.usembassy.gov
 ||kmuh.org.tw
 ||knowledgerush.com
 ||ko-fi.com
-||kobe-np.co.jp
 ||kone.com
 ||korea.net
 ||korenan2.com
@@ -6146,7 +6176,6 @@ iipdigital.usembassy.gov
 ||mahabodhi.org
 ||my.mail.ru
 ||mail-archive.com
-||mainichi.jp
 ||maiplus.com
 ||maizhong.org
 ||makkahnewspaper.com
@@ -6308,7 +6337,6 @@ iipdigital.usembassy.gov
 ||nextmedia.com
 ||nfjtyd.com
 ||ngensis.com
-||www3.nhk.or.jp
 ||nhk-ondemand.jp
 ||ninecommentaries.com
 ||taiwanyes.ning.com
@@ -6366,7 +6394,6 @@ iipdigital.usembassy.gov
 ||ofox.ai
 ||oiktv.com
 ||ok.xxx
-||okinawatimes.co.jp
 ||olemovienews.com
 ||olympicwatch.org
 ||onesto.re
@@ -7128,7 +7155,6 @@ iipdigital.usembassy.gov
 ||yobt.com
 ||yodobashi.com
 ||yolasite.com
-||yomiuri.co.jp
 ||yong.hu
 ||yorkbbs.ca
 ||youlucky.com
